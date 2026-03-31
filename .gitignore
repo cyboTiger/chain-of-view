@@ -1,0 +1,10 @@
+script.sh
+screenshots/
+__pycache__/
+.venv/
+agent/outputs/
+.vscode/
+dataset/
+*wandb*
+problem.md
+.DS_Store

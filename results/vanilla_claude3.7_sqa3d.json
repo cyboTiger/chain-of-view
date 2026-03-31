@@ -1,0 +1,201 @@
+[
+    {
+        "scene_id": "scene0702_00",
+        "question_id": 220602000017,
+        "situation": "I am sitting on the toilet with a toilet paper roll to my left.",
+        "question": "Which direction should I go if I want to use soap?",
+        "pred_ans": "Go forward through the bathroom door to the shower area.",
+        "gts": [
+            "right"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0153_00",
+        "question_id": 220602000034,
+        "situation": "I am enjoying a hot bath and the shower curtain is hanging on my right.",
+        "question": "Is the toilet seat up or down?",
+        "pred_ans": "The toilet seat is down.",
+        "gts": [
+            "down"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0256_00",
+        "question_id": 220602000091,
+        "situation": "I am standing fixing the lamp that is on top of the table and behind me there is a clothing rack.",
+        "question": "What is on the left of the clothing rack behind me?",
+        "pred_ans": "A floor lamp with white lampshade.",
+        "gts": [
+            "box"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0427_00",
+        "question_id": 220602000116,
+        "situation": "I am sitting on the chair facing a chair with a table to my left.",
+        "question": "What is on the 9 o'clock of the chair that is on my 11 o'clock?",
+        "pred_ans": "A trash bin.",
+        "gts": [
+            "door"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0633_00",
+        "question_id": 220602000121,
+        "situation": "I am sitting in an armchair with a lamp behind me.",
+        "question": "Which direction should I go if I want to open the window?",
+        "pred_ans": "Walk toward the curtains on the right side.",
+        "gts": [
+            "left"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0535_00",
+        "question_id": 220602000135,
+        "situation": "After putting the book on my right, I am leaning against the wall and thinking about what I just read.",
+        "question": "Is the bookshelf in front of me to the right tall or short?",
+        "pred_ans": "The white bookshelf to the right is short.",
+        "gts": [
+            "tall"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0146_00",
+        "question_id": 220602000173,
+        "situation": "I am standing in between the toilet on my right and the sink on my left.",
+        "question": "Is the door closed or open to my left side?",
+        "pred_ans": "There is no door visible on the left side in these images. The images show a bathroom with a toilet and sink, but no door is visible to the left of your position between the toilet and sink.",
+        "gts": [
+            "closed"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0607_00",
+        "question_id": 220602000182,
+        "situation": "I am facing the paper towel dispenser with a chair in my six o'clock direction.",
+        "question": "What color is the refrigerator on my right?",
+        "pred_ans": "The refrigerator is wooden/stainless steel with wooden cabinets.",
+        "gts": [
+            "brown"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0354_00",
+        "question_id": 220602000206,
+        "situation": "I am sitting on a chair while facing the door and there is another chair on my left next to me.",
+        "question": "Which direction should I go if I want to open the window?",
+        "pred_ans": "Look to your right, toward the glass windows.",
+        "gts": [
+            "right"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0618_00",
+        "question_id": 220602000272,
+        "situation": "I am taking out the white ball from the side pocket while my beer on the table is bot being drunk by me. I am also facing the window.",
+        "question": "Can I see chair if I turn around?",
+        "pred_ans": "Yes, you can see chairs if you turn around.",
+        "gts": [
+            "yes"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0414_00",
+        "question_id": 220602000291,
+        "situation": "I am sitting on the middle chair of the row of chairs while facing the whiteboard across the room.",
+        "question": "What color is the chair directly in front of me?",
+        "pred_ans": "Black.",
+        "gts": [
+            "black"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0153_00",
+        "question_id": 220602000304,
+        "situation": "I am using the towel and there is a bathroom cabinet on my right.",
+        "question": "Is the toilet on my left or right?",
+        "pred_ans": "The toilet is on your right.",
+        "gts": [
+            "right"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0406_00",
+        "question_id": 220602000310,
+        "situation": "I am throwing trash into the trash can with the toilet to my right.",
+        "question": "What is to my right hanging on the shower bar?",
+        "pred_ans": "A shower curtain.",
+        "gts": [
+            "towels"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0406_00",
+        "question_id": 220602000312,
+        "situation": "I am facing the toilet with a door behind me.",
+        "question": "How many towels are in the bathroom?",
+        "pred_ans": "At least 3 towels visible in the bathroom.",
+        "gts": [
+            "eight"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0146_00",
+        "question_id": 220602000344,
+        "situation": "I am walking into the room with the toilet paper dispenser in my twelve o'clock direction.",
+        "question": "What color is the backpack on the door behind me?",
+        "pred_ans": "Black and gray with white accents.",
+        "gts": [
+            "black"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0690_00",
+        "question_id": 220602000345,
+        "situation": "I am on the end of the couch closest to the armchair with chairs behind it, and I am facing the end table closest to me.",
+        "question": "What is in the cabinet to my left?",
+        "pred_ans": "Books and papers are visible in the cabinet.",
+        "gts": [
+            "book"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0702_00",
+        "question_id": 220602000354,
+        "situation": "I am throwing away a used tissue and the toilet is on my left.",
+        "question": "Is the curtain to my left open or closed?",
+        "pred_ans": "The shower curtain is closed.",
+        "gts": [
+            "open"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    },
+    {
+        "scene_id": "scene0146_00",
+        "question_id": 220602000362,
+        "situation": "I am hanging my backpack on the door.",
+        "question": "Can the amount of sink behind me divided by three?",
+        "pred_ans": "I can see there's one sink visible in the bathroom behind you. Since the question asks if the amount of sink behind you divided by three, I need to determine if the number of sinks is divisible by three.\n\nNo, one sink cannot be divided by three evenly.",
+        "gts": [
+            "no"
+        ],
+        "model_name": "anthropic/claude-3.7-sonnet"
+    }
+]
+    

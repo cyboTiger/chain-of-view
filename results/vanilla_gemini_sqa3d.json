@@ -1,0 +1,959 @@
+[
+    {
+        "scene_id": "scene0702_00",
+        "question_id": 220602000017,
+        "situation": "I am sitting on the toilet with a toilet paper roll to my left.",
+        "question": "Which direction should I go if I want to use soap?",
+        "pred_ans": "Go right.",
+        "gts": [
+            "right"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0153_00",
+        "question_id": 220602000034,
+        "situation": "I am enjoying a hot bath and the shower curtain is hanging on my right.",
+        "question": "Is the toilet seat up or down?",
+        "pred_ans": "The toilet seat is down.",
+        "gts": [
+            "down"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0256_00",
+        "question_id": 220602000091,
+        "situation": "I am standing fixing the lamp that is on top of the table and behind me there is a clothing rack.",
+        "question": "What is on the left of the clothing rack behind me?",
+        "pred_ans": "There is a curtain on the left of the clothing rack.\n",
+        "gts": [
+            "box"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0427_00",
+        "question_id": 220602000116,
+        "situation": "I am sitting on the chair facing a chair with a table to my left.",
+        "question": "What is on the 9 o'clock of the chair that is on my 11 o'clock?",
+        "pred_ans": "There is a whiteboard on the 9 o'clock of the chair that is on my 11 o'clock.\n",
+        "gts": [
+            "door"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0633_00",
+        "question_id": 220602000121,
+        "situation": "I am sitting in an armchair with a lamp behind me.",
+        "question": "Which direction should I go if I want to open the window?",
+        "pred_ans": "Go to your right.",
+        "gts": [
+            "left"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0535_00",
+        "question_id": 220602000135,
+        "situation": "After putting the book on my right, I am leaning against the wall and thinking about what I just read.",
+        "question": "Is the bookshelf in front of me to the right tall or short?",
+        "pred_ans": "The bookshelf in front of me to the right is tall.\n",
+        "gts": [
+            "tall"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0146_00",
+        "question_id": 220602000173,
+        "situation": "I am standing in between the toilet on my right and the sink on my left.",
+        "question": "Is the door closed or open to my left side?",
+        "pred_ans": "The door is closed to my left side.",
+        "gts": [
+            "closed"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0607_00",
+        "question_id": 220602000182,
+        "situation": "I am facing the paper towel dispenser with a chair in my six o'clock direction.",
+        "question": "What color is the refrigerator on my right?",
+        "pred_ans": "The refrigerator is brown.",
+        "gts": [
+            "brown"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0354_00",
+        "question_id": 220602000206,
+        "situation": "I am sitting on a chair while facing the door and there is another chair on my left next to me.",
+        "question": "Which direction should I go if I want to open the window?",
+        "pred_ans": "Go to your left.",
+        "gts": [
+            "right"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0618_00",
+        "question_id": 220602000272,
+        "situation": "I am taking out the white ball from the side pocket while my beer on the table is bot being drunk by me. I am also facing the window.",
+        "question": "Can I see chair if I turn around?",
+        "pred_ans": "Yes, you can see chairs if you turn around.",
+        "gts": [
+            "yes"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0414_00",
+        "question_id": 220602000291,
+        "situation": "I am sitting on the middle chair of the row of chairs while facing the whiteboard across the room.",
+        "question": "What color is the chair directly in front of me?",
+        "pred_ans": "The chair directly in front of me is black.",
+        "gts": [
+            "black"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0153_00",
+        "question_id": 220602000304,
+        "situation": "I am using the towel and there is a bathroom cabinet on my right.",
+        "question": "Is the toilet on my left or right?",
+        "pred_ans": "The toilet is on my right.\n",
+        "gts": [
+            "right"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0406_00",
+        "question_id": 220602000310,
+        "situation": "I am throwing trash into the trash can with the toilet to my right.",
+        "question": "What is to my right hanging on the shower bar?",
+        "pred_ans": "Towels are hanging on the shower bar.\n",
+        "gts": [
+            "towels"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0406_00",
+        "question_id": 220602000312,
+        "situation": "I am facing the toilet with a door behind me.",
+        "question": "How many towels are in the bathroom?",
+        "pred_ans": "There are 6 towels in the bathroom.",
+        "gts": [
+            "eight"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0146_00",
+        "question_id": 220602000344,
+        "situation": "I am walking into the room with the toilet paper dispenser in my twelve o'clock direction.",
+        "question": "What color is the backpack on the door behind me?",
+        "pred_ans": "The backpack on the door behind me is brown.",
+        "gts": [
+            "black"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0690_00",
+        "question_id": 220602000345,
+        "situation": "I am on the end of the couch closest to the armchair with chairs behind it, and I am facing the end table closest to me.",
+        "question": "What is in the cabinet to my left?",
+        "pred_ans": "The cabinet to your left has books and papers in it.",
+        "gts": [
+            "book"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0702_00",
+        "question_id": 220602000354,
+        "situation": "I am throwing away a used tissue and the toilet is on my left.",
+        "question": "Is the curtain to my left open or closed?",
+        "pred_ans": "The curtain is closed.",
+        "gts": [
+            "open"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0146_00",
+        "question_id": 220602000362,
+        "situation": "I am hanging my backpack on the door.",
+        "question": "Can the amount of sink behind me divided by three?",
+        "pred_ans": "Yes, it can.\n",
+        "gts": [
+            "no"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0221_00",
+        "question_id": 220602000371,
+        "situation": "I am walking into the room with the bathroom vanity on my right.",
+        "question": "What is hung on the nook to my right side?",
+        "pred_ans": "An iron and ironing board are hung on the nook to my right side.\n",
+        "gts": [
+            "ironing board"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0574_00",
+        "question_id": 220602000377,
+        "situation": "Crouching in front of the bench and emptying the trash.",
+        "question": "Which way should I leave?",
+        "pred_ans": "Leave through the door.",
+        "gts": [
+            "left"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0578_00",
+        "question_id": 220602000378,
+        "situation": "I am stood at the pc table, setting up the whiteboard to my right.",
+        "question": "Is the number of chairs under the table on my 8 o'clock direction odd or even?",
+        "pred_ans": "Even.\n",
+        "gts": [
+            "even"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0702_00",
+        "question_id": 220602000384,
+        "situation": "I am sitting on the toilet with a toilet paper roll to my left.",
+        "question": "Is the amount of towel I am facing odd or even?",
+        "pred_ans": "Even.\n",
+        "gts": [
+            "odd"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0203_00",
+        "question_id": 220602000415,
+        "situation": "I am picking up a bag with the coffee table on my left.",
+        "question": "Where can I find a book to read?",
+        "pred_ans": "There is a book on the coffee table to your left.",
+        "gts": [
+            "left"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0578_00",
+        "question_id": 220602000425,
+        "situation": "I am standing in front of table and facing trashcan.",
+        "question": "How many chairs are at the table behind me?",
+        "pred_ans": "There are 2 chairs at the table behind me.",
+        "gts": [
+            "four"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0702_00",
+        "question_id": 220602000430,
+        "situation": "I am taking a shower and there is a shower curtain on my right.",
+        "question": "Which direction should I go if I want to exit the room?",
+        "pred_ans": "Go left.",
+        "gts": [
+            "right"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0535_00",
+        "question_id": 220602000442,
+        "situation": "I am standing ahead of the mat and my backside is facing the window and looking at the chair.",
+        "question": "What is on top of the desk that is on my left?",
+        "pred_ans": "A picture frame and a black container are on top of the desk that is on my left.",
+        "gts": [
+            "book"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0203_00",
+        "question_id": 220602000449,
+        "situation": "I just walked into the room through the doors.",
+        "question": "How many armchairs are directly in front of me?",
+        "pred_ans": "One.\n",
+        "gts": [
+            "zero"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0618_00",
+        "question_id": 220602000470,
+        "situation": "I am taking out the white ball from the side pocket while my beer on the table is bot being drunk by me. I am also facing the window.",
+        "question": "Is the shape of pool table in front of me round, square or rectangular?",
+        "pred_ans": "Rectangular.",
+        "gts": [
+            "rectangular"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0496_00",
+        "question_id": 220602000476,
+        "situation": "I am walking into the room.",
+        "question": "Which direction should I go if I want to open a window?",
+        "pred_ans": "Go straight.",
+        "gts": [
+            "right"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0406_00",
+        "question_id": 220602000530,
+        "situation": "I am facing the sink and the toilet is to my right within reach.",
+        "question": "Is the bathroom counter the same color as the bathtub behind me?",
+        "pred_ans": "No.",
+        "gts": [
+            "no"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0389_00",
+        "question_id": 220602000531,
+        "situation": "I am standing by backpack on my left side and the bed is behind me while the curtain is in my six o'clock direction.",
+        "question": "Are there more doors to my left than there are to my right?",
+        "pred_ans": "No.\n",
+        "gts": [
+            "no"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0565_00",
+        "question_id": 220602000549,
+        "situation": "I am facing a chair and there is a printer on my right.",
+        "question": "If I turned directly around and walked straight, what would I first hit?",
+        "pred_ans": "You would first hit boxes.\n",
+        "gts": [
+            "cart"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0535_00",
+        "question_id": 220602000551,
+        "situation": "I am standing ahead of the mat and my backside is facing the window and looking at the chair.",
+        "question": "What is below the window behind me?",
+        "pred_ans": "There is a plant on a red surface below the window behind me.",
+        "gts": [
+            "mat"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0496_00",
+        "question_id": 220602000590,
+        "situation": "I am sitting on a chair facing the table with the blackboard behind me and a chair on my left within reach.",
+        "question": "Is the amount of table I am facing odd or even?",
+        "pred_ans": "Even.\n",
+        "gts": [
+            "odd"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0565_00",
+        "question_id": 220602000656,
+        "situation": "Standing by the door on my left, I am pulling the cart out in front of me.",
+        "question": "Need to pick up the printouts, which way to go?",
+        "pred_ans": "Go straight ahead.",
+        "gts": [
+            "backward"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0100_00",
+        "question_id": 220602000658,
+        "situation": "I am standing on the rug by the bathroom cabinet and facing the toilet.",
+        "question": "To put on my slippers which way do I turn?",
+        "pred_ans": "Turn left.\n",
+        "gts": [
+            "left"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0139_00",
+        "question_id": 220602000689,
+        "situation": "I am washing my hands facing a shelf.",
+        "question": "What can I add to the dryer to keep the clothes from sticking together due to static?",
+        "pred_ans": "Bounce is on top of the dryer.",
+        "gts": [
+            "dryer sheets"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0153_00",
+        "question_id": 220602000706,
+        "situation": "I am standing on a black rug and the shower curtain is on my right.",
+        "question": "Which direction should I go if I want to leave the room?",
+        "pred_ans": "Go right.",
+        "gts": [
+            "back"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0689_00",
+        "question_id": 220602000728,
+        "situation": "I am facing a window with a trash can in front of it, and there is a red chair behind me facing the opposite direction.",
+        "question": "Am I in the kitchen?",
+        "pred_ans": "No.\n",
+        "gts": [
+            "no"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0496_00",
+        "question_id": 220602000742,
+        "situation": "I am standing behind two chairs with trash cans against the wall behind me.",
+        "question": "Which direction should I go if I want to open the window?",
+        "pred_ans": "Go forward.",
+        "gts": [
+            "right"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0689_00",
+        "question_id": 220602000757,
+        "situation": "I am standing by the table facing the chair in the middle of three chairs, and there is a whiteboard directly behind me.",
+        "question": "Does the window to my right have a curtain covering it?",
+        "pred_ans": "No, the window to my right does not have a curtain covering it.",
+        "gts": [
+            "no"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0100_00",
+        "question_id": 220602000759,
+        "situation": "I am opening the shower door with the step stool on my left.",
+        "question": "What object is directly in front of me?",
+        "pred_ans": "The toilet.\n",
+        "gts": [
+            "towel"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0565_00",
+        "question_id": 220602000761,
+        "situation": "I am looking outside and there is one recycling bin in front of me.",
+        "question": "Is the number of desks in the room odd or even?",
+        "pred_ans": "Even.\n",
+        "gts": [
+            "even"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0153_00",
+        "question_id": 220602000765,
+        "situation": "I am using the towel and there is a bathroom cabinet on my right.",
+        "question": "Which direction do I have to walk to leave?",
+        "pred_ans": "Walk to your right.\n",
+        "gts": [
+            "left"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0203_00",
+        "question_id": 220602000778,
+        "situation": "I am organizing a shelf with the coffee table in my six o'clock direction.",
+        "question": "Can I see the footrest where I am standing?",
+        "pred_ans": "Yes, I can see the footrest.",
+        "gts": [
+            "no"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0618_00",
+        "question_id": 220602000829,
+        "situation": "Standing in between a long table and a chair while facing away from the wall.",
+        "question": "Is the shape of pool table to my left front round, square or rectangular?",
+        "pred_ans": "Rectangular.",
+        "gts": [
+            "rectangular"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0382_00",
+        "question_id": 220602000830,
+        "situation": "I am fixing a radiator, while having a desk behind me.",
+        "question": "Is their light entering the room from my 8 o'clock direction?",
+        "pred_ans": "Yes, there is light entering the room from your 8 o'clock direction.",
+        "gts": [
+            "yes"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0221_00",
+        "question_id": 220602000894,
+        "situation": "I am fixing the cabinet with a few bags by my right foot.",
+        "question": "If I wanted to take a break and take a nap, is there a bed I could sleep on?",
+        "pred_ans": "Yes, there are two beds in the room.",
+        "gts": [
+            "yes"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0338_00",
+        "question_id": 220602000942,
+        "situation": "I am throwing litter into the recycling bin with the counter within reach on my right.",
+        "question": "Is the door in front of me open or closed?",
+        "pred_ans": "The door is open.",
+        "gts": [
+            "closed"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0382_00",
+        "question_id": 220602000944,
+        "situation": "I am fixing a radiator, while having a desk behind me.",
+        "question": "If I just about to leave the house, which direction should I move to?",
+        "pred_ans": "Move to your left.",
+        "gts": [
+            "backward"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0382_00",
+        "question_id": 220602000957,
+        "situation": "I am facing a desk, while having a radiator behind me.",
+        "question": "What is the color of the radiator behind me?",
+        "pred_ans": "The radiator behind me is white.",
+        "gts": [
+            "white"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0203_00",
+        "question_id": 220602000995,
+        "situation": "I am putting down a box with the shorter shelf right behind me.",
+        "question": "Where do I go to get the bag near the shelf before leaving?",
+        "pred_ans": "The bag is next to the shelf.",
+        "gts": [
+            "backward"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0686_00",
+        "question_id": 220602001002,
+        "situation": "I am throwing away my used tissue and there is one sink on my left.",
+        "question": "Which direction should I go if I want to mirror?",
+        "pred_ans": "Go right.",
+        "gts": [
+            "left"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0278_00",
+        "question_id": 220602001096,
+        "situation": "I am throwing trash into the trash can while standing between the copier and the bulletin board.",
+        "question": "How many paper cutters are on the counter to my left?",
+        "pred_ans": "One.\n",
+        "gts": [
+            "one"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0690_00",
+        "question_id": 220602001120,
+        "situation": "I am on the end of the couch closest to the armchair with chairs behind it, and I am facing the end table closest to me.",
+        "question": "What material makes the cabinet to my left?",
+        "pred_ans": "The cabinet to my left is made of wood.",
+        "gts": [
+            "wood"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0494_00",
+        "question_id": 220602001127,
+        "situation": "I am in front of a trashcan and a chair is within arms reach of me.",
+        "question": "What is behind me on the floor when I turn around?",
+        "pred_ans": "There is a trashcan and carpet on the floor behind me.",
+        "gts": [
+            "trashcan"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0256_00",
+        "question_id": 220602001164,
+        "situation": "Standing by the table with a tray rack to my immediate right.",
+        "question": "Is the amount of chair on my left side, odd or even?",
+        "pred_ans": "Odd.\n",
+        "gts": [
+            "odd"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0702_00",
+        "question_id": 220602001179,
+        "situation": "I am throwing away a used tissue and the toilet is on my left.",
+        "question": "What material is the shower curtain made of to my left?",
+        "pred_ans": "The shower curtain is made of fabric.",
+        "gts": [
+            "unknown"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0256_00",
+        "question_id": 220602001208,
+        "situation": "I am facing a tray rack, while there is a curtain on my left and a stand behind me.",
+        "question": "Is the total amount of the chair, odd or even?",
+        "pred_ans": "Odd.\n",
+        "gts": [
+            "odd"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0494_00",
+        "question_id": 220602001217,
+        "situation": "I am sitting on a chair facing the table while being between a whiteboard on my right and a chair on my left.",
+        "question": "Where do I need to turn to get to the door?",
+        "pred_ans": "Turn left.\n",
+        "gts": [
+            "left"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0690_00",
+        "question_id": 220602001239,
+        "situation": "I am looking for my work files in the cabinet but all I am think about is sitting on the armchair behind me. There is a coffee table in my 4 o'clock direction.",
+        "question": "How many arm chairs behind me?",
+        "pred_ans": "There are at least 2 arm chairs behind me.\n",
+        "gts": [
+            "four"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0146_00",
+        "question_id": 220602001240,
+        "situation": "I am facing the toilet with the sink behind me.",
+        "question": "Is the toilet paper within reach of the toilet I am facing?",
+        "pred_ans": "Yes",
+        "gts": [
+            "yes"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0377_00",
+        "question_id": 220602001243,
+        "situation": "I am facing the board and there is a crate by my left foot.",
+        "question": "How many windows to my left?",
+        "pred_ans": "There is 1 window to my left.",
+        "gts": [
+            "one"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0377_00",
+        "question_id": 220602001256,
+        "situation": "I am facing the furnace and there is one bucket by my right foot and a shelf in my around nine o'clock direction.",
+        "question": "What object in front of me has a pilot light?",
+        "pred_ans": "The furnace has a pilot light.",
+        "gts": [
+            "furnace"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0355_00",
+        "question_id": 220602001266,
+        "situation": "I am smelling the flowers in front of me and the flowers I pick I will put down on round coffee table on my left.",
+        "question": "Does the display case behind me contain anything?",
+        "pred_ans": "Yes, the display case behind me contains something.\n",
+        "gts": [
+            "yes"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0578_00",
+        "question_id": 220602001276,
+        "situation": "I am standing in front of a table on the wall and the whiteboard is on my right side.",
+        "question": "Which way should I turn in order to exit the room?",
+        "pred_ans": "Turn right.",
+        "gts": [
+            "left"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0686_00",
+        "question_id": 220602001328,
+        "situation": "I am entering a stall and I can see a tpilet seat cover dispenser in front of me.",
+        "question": "Which direction should I go if I want to use sink?",
+        "pred_ans": "Go to the left.",
+        "gts": [
+            "right"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0414_00",
+        "question_id": 220602001363,
+        "situation": "I am sitting on the middle chair of the row of chairs while facing the whiteboard across the room.",
+        "question": "What color is the table in front of me?",
+        "pred_ans": "The table in front of me is light brown.",
+        "gts": [
+            "brown"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0651_00",
+        "question_id": 220602001383,
+        "situation": "I am sitting by the table facing the kitchen across the room in front of me.",
+        "question": "What color are the kitchen cabinets in front of me?",
+        "pred_ans": "The kitchen cabinets in front of me are white.\n",
+        "gts": [
+            "white"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0355_00",
+        "question_id": 220602001405,
+        "situation": "Sitting by the table and there is a plant to my immediate right.",
+        "question": "How should I turn to see the display case?",
+        "pred_ans": "Turn left.",
+        "gts": [
+            "backward"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0354_00",
+        "question_id": 220602001463,
+        "situation": "I am sitting on a chair while looking at the TV and there is a chair on the same side of the table on my right.",
+        "question": "Is the door open or closed?",
+        "pred_ans": "The door is open.",
+        "gts": [
+            "open"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0221_00",
+        "question_id": 220602001498,
+        "situation": "I am turning on the lamp while standing between two beds.",
+        "question": "What is further away from me, a picture or a radiator?",
+        "pred_ans": "A picture is further away.",
+        "gts": [
+            "radiator"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0153_00",
+        "question_id": 220602001499,
+        "situation": "I am enjoying a hot bath and the shower curtain is hanging on my right.",
+        "question": "Is the shower curtain open or closed?",
+        "pred_ans": "The shower curtain is closed.\n",
+        "gts": [
+            "open"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0664_00",
+        "question_id": 220602001537,
+        "situation": "I am looking at mirror and combing my hair with a hairbrush that was in the bathroom vanity.",
+        "question": "Is the door to my right open or closed?",
+        "pred_ans": "The door to your right is open.\n",
+        "gts": [
+            "closed"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0203_00",
+        "question_id": 220602001553,
+        "situation": "I am picking up a bag with the coffee table on my left.",
+        "question": "What is the only transparent object in front of me?",
+        "pred_ans": "The only transparent object in front of me is the doors.\n",
+        "gts": [
+            "window"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0427_00",
+        "question_id": 220602001561,
+        "situation": "I am writing on the whiteboard while being between a door on my left and a chair on my right.",
+        "question": "What shape is the table behind me?",
+        "pred_ans": "The table behind you is round.\n",
+        "gts": [
+            "round"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0100_00",
+        "question_id": 220602001562,
+        "situation": "I am opening the door.",
+        "question": "Does the stool on my right have the same color as the sky?",
+        "pred_ans": "No.",
+        "gts": [
+            "no"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0689_00",
+        "question_id": 220602001598,
+        "situation": "I am facing the door with a red chair on my right, and a black chair behind me.",
+        "question": "Is the shape of table behind me round, square or rectangular?",
+        "pred_ans": "The shape of the table behind me is rectangular.\n",
+        "gts": [
+            "rectangular"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0664_00",
+        "question_id": 220602001625,
+        "situation": "I am looking at mirror and combing my hair with a hairbrush that was in the bathroom vanity.",
+        "question": "What color is the toilet to my left?",
+        "pred_ans": "The toilet is white.",
+        "gts": [
+            "white"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0338_00",
+        "question_id": 220602001628,
+        "situation": "I am facing some boxes, while there is a cabinet on my right and a copier behind me.",
+        "question": "What is on the 11 o'clock of the recycling bin that is on my 8 o'clock?",
+        "pred_ans": "A door.\n",
+        "gts": [
+            "cabinets"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0389_00",
+        "question_id": 220602001631,
+        "situation": "I am sitting on a chair facing the bed in front of me with a table on my left.",
+        "question": "Can the amount of TV behind me divided by three?",
+        "pred_ans": "Yes.",
+        "gts": [
+            "no"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0535_00",
+        "question_id": 220602001661,
+        "situation": "I am sitting on a chair in between a shelf on my right and a box on the other side.",
+        "question": "Is the picture on the shelf or on the wall?",
+        "pred_ans": "The picture is on the shelf.\n",
+        "gts": [
+            "shelf"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0689_00",
+        "question_id": 220602001685,
+        "situation": "I am sitting on a chair facing the whiteboard and there are two empty chairs on my left. The table is in front of me.",
+        "question": "What is the shape of the table that is in front of me?",
+        "pred_ans": "The table is rectangular.",
+        "gts": [
+            "rectangle"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0578_00",
+        "question_id": 220602001689,
+        "situation": "I place my backpack on the chair behind me before looking out of the window.",
+        "question": "How many whiteboards can I see on my left?",
+        "pred_ans": "I can see two whiteboards on my left.",
+        "gts": [
+            "one"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0702_00",
+        "question_id": 220602001698,
+        "situation": "I am standing in front of the bathtub and there is a toilet on my right.",
+        "question": "Can I answer a phone call without walking anywhere?",
+        "pred_ans": "Yes, there is a phone on the wall next to the toilet.\n",
+        "gts": [
+            "yes"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0651_00",
+        "question_id": 220602001749,
+        "situation": "I am sitting by the table facing the kitchen across the room in front of me.",
+        "question": "How many chairs to my left?",
+        "pred_ans": "There are 2 chairs to my left.",
+        "gts": [
+            "one"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    },
+    {
+        "scene_id": "scene0427_00",
+        "question_id": 220602001791,
+        "situation": "I am writing on the whiteboard while being between a door on my left and a chair on my right.",
+        "question": "How many chairs are on my right?",
+        "pred_ans": "There are 2 chairs on my right.",
+        "gts": [
+            "two"
+        ],
+        "model_name": "google/gemini-2.0-flash-001"
+    }
+]    
